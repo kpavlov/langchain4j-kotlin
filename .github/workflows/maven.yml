@@ -46,7 +46,7 @@ jobs:
           annotate_only: true
 
       - name: Upload coverage reports to Codecov
-        uses: codecov/codecov-action@v5
+        uses: codecov/codecov-action@v7
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           slug: kpavlov/langchain4j-kotlin
